@@ -1,5 +1,6 @@
-# Vue 3 + Vite
+这个系统是一个**端到端**的商城后台管理解决方案，核心在于通过**数据驱动**来优化业务决策和运营效率。
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
-
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+- **直观的数据仪表盘：** 首页集成了**实时数据分析**和**关键指标（KPI）监控**。通过可视化的图表（如订单统计图）和关键数字（如支付订单、销售额、新增用户），运营团队可以**一目了然地掌握商城的核心运营状况**，实现**精细化管理**。
+- **数据可视化**：**“我负责开发了首页的数据仪表盘，采用了ECharts库实现订单、销售额等关键数据的实时图表展示，帮助运营团队提升了数据洞察效率。”**
+- **模块化**：**“主导设计并实现了分销、优惠券等模块，并采用了模块化架构，为未来业务扩展奠定了坚实基础。”**
+- **用户体验**：**“通过优化前端界面交互和数据加载性能，确保了后台操作流畅，提升了管理员的工作效率**
